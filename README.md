@@ -1,4 +1,17 @@
+```text
+zeitu@zeitu-PC ~ $ fastfetch
+-------------------------
+role      Software Engineer
+stack     Next.js · React · TypeScript · Node.js · Rust
+motion    GSAP · Framer Motion · SVG
+editor    Neovim, btw
+studied   CSE @ LU
+uptime    3+ years shipping production code
+location  Sylhet, BD (UTC+6)
+```
+
 <!--WAKAPI:START-->
+
 ```text
 Typescript    15h 01m  █████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   42.7%
 Rust           6h 15m  ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   17.8%
@@ -11,4 +24,5 @@ INI            1h 00m  █░░░░░░░░░░░░░░░░░░
 YAML           0h 49m  █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.4%
 Json           0h 46m  █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.2%
 ```
+
 <!--WAKAPI:END-->

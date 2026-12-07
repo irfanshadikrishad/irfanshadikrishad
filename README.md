@@ -1,13 +1,13 @@
 ```text
-zeitu@zeitu-PC ~ $ fastfetch
+irfanshadikrishad@ubuntu-PC ~ $ fastfetch
 -------------------------
-role      Software Engineer
-stack     Next.js · React · TypeScript · Node.js · Rust
-motion    GSAP · Framer Motion · SVG
-editor    Neovim, btw
-studied   CSE @ LU
-uptime    3+ years shipping production code
-location  Sylhet, BD (UTC+6)
+role            Software Engineer
+stack           Next.js · React · TypeScript · Node.js · Rust
+motion          GSAP · Framer Motion · SVG
+editor          Neovim, btw
+studied         CSE @ LU
+uptime          3+ years shipping production code
+location        Sylhet, BD (UTC+6)
 ```
 
 <!--WAKAPI:START-->
